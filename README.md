@@ -6,6 +6,12 @@ just an enthusiast who likes tech and learning new things
 
 <br/>
 
+<img src="https://img.shields.io/badge/🤖_AI-6d28d9?style=for-the-badge&labelColor=0f0c29"/>
+<img src="https://img.shields.io/badge/🎧_vibe_coding-22d3ee?style=for-the-badge&labelColor=0f0c29"/>
+<img src="https://img.shields.io/badge/🔐_cyber_security-f43f5e?style=for-the-badge&labelColor=0f0c29"/>
+
+<br/><br/>
+
 <img src="https://skillicons.dev/icons?i=js,ts,py,html,css,react,linux,git&perline=8" />
 
 <br/><br/>
