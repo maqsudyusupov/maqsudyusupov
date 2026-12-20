@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nodejs,python,git&theme=dark" alt=""/>
+<img src="https://skillicons.dev/icons?i=python,bash,linux,kali,docker,git,github,vscode,vim,pytorch,tensorflow,c,cpp,rust,go,powershell,js,ts,html,css,react,nodejs&theme=dark&perline=11" alt=""/>
 
 <br/><br/>
 
